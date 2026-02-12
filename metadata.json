@@ -1,0 +1,8 @@
+{
+  "name": "Demo 'Hello world' plugin fork",
+  "type": "helper",
+  "properties": {
+    "user_type": "all",
+    "component": "all"
+  }
+}
